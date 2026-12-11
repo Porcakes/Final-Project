@@ -1,0 +1,234 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background: #f3f7f8;
+    color: #263238;
+}
+
+header {
+    background: #087f8c;
+    color: white;
+    padding: 20px 8%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+header h1 span {
+    color: #a8f0e8;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin-left: 18px;
+}
+
+.container {
+    width: 85%;
+    max-width: 1100px;
+    margin: auto;
+}
+
+.hero {
+    background: white;
+    padding: 55px 35px;
+    margin-top: 30px;
+    border-radius: 12px;
+    text-align: center;
+}
+
+.hero h2 {
+    color: #087f8c;
+    font-size: 35px;
+    margin: 15px 0;
+}
+
+.hero p {
+    line-height: 1.7;
+}
+
+.section {
+    margin: 35px 0;
+}
+
+.section h2 {
+    margin-bottom: 20px;
+    color: #087f8c;
+}
+
+.stats-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 15px;
+}
+
+.stat-card {
+    background: white;
+    padding: 22px;
+    border-radius: 10px;
+    text-align: center;
+    box-shadow: 0 3px 12px #0000000a;
+}
+
+.stat-card h3 {
+    font-size: 30px;
+    color: #087f8c;
+    margin-top: 10px;
+}
+
+.form-container {
+    background: white;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 3px 12px #0000000a;
+}
+
+.form-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 18px;
+}
+
+.form-group {
+    margin-bottom: 18px;
+}
+
+label {
+    display: block;
+    font-weight: bold;
+    margin-bottom: 8px;
+}
+
+input, select, textarea {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #ccd5d8;
+    border-radius: 7px;
+    font-size: 15px;
+}
+
+textarea {
+    resize: vertical;
+}
+
+button {
+    border: none;
+    padding: 11px 17px;
+    border-radius: 7px;
+    cursor: pointer;
+    font-weight: bold;
+    margin: 4px;
+}
+
+.submit-btn {
+    background: #087f8c;
+    color: white;
+    width: 100%;
+    padding: 15px;
+    font-size: 16px;
+}
+
+button:hover {
+    opacity: 0.85;
+}
+
+.confirm-btn {
+    background: #16834a;
+    color: white;
+}
+
+.cancel-btn {
+    background: #d98a24;
+    color: white;
+}
+
+.delete-btn {
+    background: #c83d3d;
+    color: white;
+}
+
+.appointment-card {
+    background: white;
+    padding: 22px;
+    margin-bottom: 15px;
+    border-radius: 10px;
+    border-left: 5px solid #087f8c;
+    box-shadow: 0 3px 12px #0000000a;
+}
+
+.appointment-card h3 {
+    color: #087f8c;
+    margin-bottom: 12px;
+}
+
+.appointment-card p {
+    margin: 8px 0;
+    overflow-wrap: anywhere;
+}
+
+.status-pending {
+    color: #d98a24;
+    font-weight: bold;
+}
+
+.status-confirmed {
+    color: #16834a;
+    font-weight: bold;
+}
+
+.status-cancelled {
+    color: #c83d3d;
+    font-weight: bold;
+}
+
+.empty-message {
+    background: white;
+    padding: 25px;
+    text-align: center;
+    border-radius: 10px;
+}
+
+footer {
+    background: #087f8c;
+    color: white;
+    padding: 25px;
+    text-align: center;
+    margin-top: 50px;
+    line-height: 1.8;
+}
+
+@media (max-width: 700px) {
+    .container {
+        width: 92%;
+    }
+
+    .stats-grid {
+        grid-template-columns: 1fr 1fr;
+    }
+
+    .form-grid {
+        grid-template-columns: 1fr;
+    }
+
+    header {
+        justify-content: center;
+        text-align: center;
+    }
+
+    nav a {
+        margin: 5px;
+        display: inline-block;
+    }
+
+    .hero h2 {
+        font-size: 27px;
+    }
+}

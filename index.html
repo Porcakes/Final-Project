@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+    <h1>CarePoint<span>.</span></h1>
+
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#booking">Book Appointment</a>
+        <a href="#appointments">Appointments</a>
+    </nav>
+</header>
+
+<main class="container">
+
+    <section class="hero" id="home">
+        <h2>Your Health, Our Priority.</h2>
+        <p>
+            Welcome to CarePoint Clinic Appointment System.
+            Book and manage your clinic appointments easily.
+        </p>
+    </section>
+
+    <!-- DASHBOARD -->
+    <section class="section">
+        <h2>Appointment Dashboard</h2>
+
+        <div class="stats-grid">
+            <div class="stat-card">
+                <p>Total Appointments</p>
+                <h3 id="totalAppointments">0</h3>
+            </div>
+
+            <div class="stat-card">
+                <p>Pending</p>
+                <h3 id="pendingAppointments">0</h3>
+            </div>
+
+            <div class="stat-card">
+                <p>Confirmed</p>
+                <h3 id="confirmedAppointments">0</h3>
+            </div>
+
+            <div class="stat-card">
+                <p>Cancelled</p>
+                <h3 id="cancelledAppointments">0</h3>
+            </div>
+        </div>
+    </section>
+
+    <!-- BOOKING FORM -->
+    <section class="section" id="booking">
+        <h2>Book Your Appointment</h2>
+
+        <div class="form-container">
+            <form id="appointmentForm">
+
+                <div class="form-grid">
+                    <div class="form-group">
+                        <label for="patientName">Full Name *</label>
+                        <input type="text" id="patientName" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="patientEmail">Email Address *</label>
+                        <input type="email" id="patientEmail" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="patientPhone">Phone Number *</label>
+                        <input type="tel" id="patientPhone" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="doctor">Select Doctor *</label>
+                        <select id="doctor" required>
+                            <option value="">Choose a doctor</option>
+                            <option value="General Doctor">General Doctor</option>
+                            <option value="Pediatrician">Pediatrician</option>
+                            <option value="Dentist">Dentist</option>
+                            <option value="Cardiologist">Cardiologist</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="appointmentDate">Appointment Date *</label>
+                        <input type="date" id="appointmentDate" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="appointmentTime">Appointment Time *</label>
+                        <select id="appointmentTime" required>
+                            <option value="">Choose a time</option>
+                            <option value="09:00">09:00 AM</option>
+                            <option value="10:00">10:00 AM</option>
+                            <option value="11:00">11:00 AM</option>
+                            <option value="13:00">01:00 PM</option>
+                            <option value="14:00">02:00 PM</option>
+                            <option value="15:00">03:00 PM</option>
+                        </select>
+                    </div>
+                </div>
+
+                <div class="form-group">
+                    <label for="reason">Reason for Appointment</label>
+                    <textarea id="reason" rows="4"></textarea>
+                </div>
+
+                <button type="submit" class="submit-btn">
+                    Confirm Appointment
+                </button>
+
+            </form>
+        </div>
+    </section>
+
+    <!-- APPOINTMENT LIST -->
+    <section class="section" id="appointments">
+        <h2>Manage Appointments</h2>
+
+        <div id="appointmentList">
+            <p class="empty-message">No appointments available.</p>
+        </div>
+    </section>
+
+</main>
+
+<footer>
+    <h2>CarePoint.</h2>
+    <p>Your Health, Our Priority.</p>
+    <p>© 2026 CarePoint Clinic Appointment System</p>
+    <small>Demo project only. Do not enter real sensitive patient information.</small>
+</footer>
+</body>
+</html>
